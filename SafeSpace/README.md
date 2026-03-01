@@ -11,7 +11,7 @@ sudo apt install git
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Justcosa/Mind-Mesh.git
+git clone https://github.com/boycardinal/SafeSpace
 ```
 
 2. Create a python virtual environment inside the folder
@@ -41,16 +41,10 @@ python fastAPI/journalAPI.py
 flet run main.py
 ```
 
-> 📈 **Note:** The statistics page now displays both monthly and weekly
-> journal log counts in a combined plot. A **Refresh** button (🔄) regenerates
-> the chart on demand. Each refresh creates a new image file so the display is
-> never cached; if the plot ever disappears or seems stale just click Refresh
-> again or navigate away and back to reload it.
-
 ## Closing the app
 ### In both terminals, press ***ctrl+c*** to close the FastAPI server and the app
 
 ## Contributors
-- Beloy, John Ernest M.
-- Vicente, Joaquin
-- Villanueva, Reema
+- Quinto, Karl
+- Mendoza, John Cyril
+- Miguel, Juan 
